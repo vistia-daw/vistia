@@ -1,0 +1,103 @@
+.contenedor-menu-vendedor{
+    display: flex;
+    min-height: 100vh;
+}
+
+.menu-vendedor{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 220px;
+    padding: 20px;
+}
+
+.nombre-tienda{
+    padding-bottom: 40px;
+    font-weight: lighter;
+}
+
+
+
+.menu-principal-vendedor{
+    flex: 1;
+    background-color: #f5f5f5;
+    padding: 24px;
+}
+
+.menu-principal-vendedor h1{
+  font-weight: bold;
+}
+
+.lista-enlaces {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-enlaces li {
+    margin-bottom: 16px;
+}
+
+.lista-enlaces a {
+    color: white;
+    text-decoration: none;
+}
+
+.listado-productos{
+    background-color: white;
+    border-radius: 8px;
+    margin-top: 20px;
+}	
+
+.listado-productos table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.listado-productos th{
+    text-align: left;
+    background-color: #f5f5f5;
+    color: #666666;
+}
+
+.listado-productos th, .listado-productos td{
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+    font-size: 14px;
+}	
+
+.stock-talla {
+    display: inline-block;
+    padding: 3px 6px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    margin-right: 4px;
+    font-size: 12px;
+}
+
+.stock-agotado {
+    background-color: #fee2e2;
+    border-color: #b91c1c;
+    color: #b91c1c;
+}
+
+.listado-productos button {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.editar-producto {
+    border: 1px solid #dddddd;
+    color: #333333;
+    background-color: white;
+}
+
+.eliminar-producto {
+    border: 1px solid #b91c1c;
+    color: #b91c1c;
+    background-color: white;
+}
+
+.listado-productos button:disabled {
+    cursor: not-allowed;
+}
