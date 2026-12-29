@@ -17,6 +17,6 @@
     </div>
     <div class="campo-marca">
         <label for="gastosEnvio">Gastos de envío (€):</label>
-        <input type="number" id="gastosEnvio" name="gastos_envio" placeholder="Escriba el gasto de envío" step="0.01" min="0.01" required>
+        <input type="number" id="gastosEnvio" name="gastos_envio" placeholder="Escriba el gasto de envío" step="0.01" min="0" required>
     </div>
 </fieldset>
