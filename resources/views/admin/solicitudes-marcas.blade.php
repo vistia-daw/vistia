@@ -16,9 +16,12 @@
                     <td>{{$marca->nombre_marca}}</td>
                     <td>{{$marca->nif}}</td>
                     <td>{{$marca->created_at}}</td>
-                    <td>
-                        <button type="button" class="aprobar-marca" disabled>Aprobar</button>
-                        <button type="button" class="rechazar-marca" disabled>Rechazar</button>
+                   <td>
+                        <form method="POST" action="{{ route('admin.solicitudes-marcas.resolver', $marca->id) }}">
+                        @csrf
+                            <button type="submit" class="aprobar-marca" name="estado_marca" value="Aprobada">Aprobar</button>
+                            <button type="submit" class="rechazar-marca" name="estado_marca" value="Rechazada">Rechazar</button>
+                        </form>
                     </td>
                 </tr>    
                 @empty
