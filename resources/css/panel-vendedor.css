@@ -101,3 +101,79 @@
 .listado-productos button:disabled {
     cursor: not-allowed;
 }
+
+.crear-producto{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}	
+.crear-producto h2{
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 16px;
+}	
+.crear-producto form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+}
+
+.datos-producto{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}	
+
+.imagen-producto{
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+}	
+.variantes table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}	
+
+.variantes th, .variantes td{
+    padding: 6px;
+    text-align: left;
+}	
+
+#anadirVariante {
+    margin-top: 12px;
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.crear-producto input[type="submit"] {
+    grid-column: 1 / -1;
+    justify-self: end;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.datos-producto input,
+.datos-producto select,
+.datos-producto textarea,
+.variantes input[type="text"],
+.variantes input[type="number"],
+.variantes select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+.eliminar-variante {
+    color: #b91c1c;
+    border: 1px solid #b91c1c;
+    border-radius: 4px;
+    padding: 5px 8px;
+    cursor: pointer;
+}

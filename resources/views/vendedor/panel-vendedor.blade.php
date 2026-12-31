@@ -1,4 +1,4 @@
-@vite('resources/css/app.css')
+@vite(['resources/css/app.css', 'resources/js/app.js'])
 <!-- contenedor del menú del vendedor -->
 <div class="contenedor-menu-vendedor">
     <!-- barra lateral página vendedor -->
@@ -20,5 +20,6 @@
     <main class="menu-principal-vendedor">
         <h1>Mis productos</h1>
         @include('vendedor.listado-productos')
+        @include('vendedor.formulario-crear-producto')
     </main>
 </div>    
