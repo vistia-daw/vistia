@@ -7,7 +7,7 @@ class ReglasRegistroMarca
     public static function reglas(): array
     {
         return [
-            'nombre_marca' => 'required|string|max:100',
+            'nombre_marca' => 'required|string|max:100|unique:marcas,nombre_marca',
             'nif' => 'required|string|size:9',
             'razon_social' => 'required|string|max:150',
             'direccion' => 'required|string|max:255',
