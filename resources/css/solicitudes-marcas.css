@@ -1,0 +1,46 @@
+.solicitudes-marcas{
+    background-color: white;
+    padding: 16px;
+    border-radius: 8px;
+}	
+.solicitudes-marcas h2{
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 16px;
+}	
+.solicitudes-marcas table{
+    width: 100%;
+    border-collapse: collapse;
+}	
+.solicitudes-marcas th{
+    text-align: left;
+    color: #666666;
+}
+.solicitudes-marcas th, .solicitudes-marcas td	{
+    padding: 10px; 
+    border-bottom: 1px solid #dddddd;
+    font-size: 14px;
+}
+
+.solicitudes-marcas button{
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.solicitudes-marcas button{
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.aprobar-marca {
+    background-color: #166534;
+    color: white;
+}
+
+.rechazar-marca {
+    background-color: white;
+    color: #b91c1c;
+    border: 1px solid #b91c1c;
+}
