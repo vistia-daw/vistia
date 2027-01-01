@@ -1,0 +1,33 @@
+/* formato para el contenedor principal*/
+.campos-registro-marca{
+    background-color: #f7f7f7;
+    border:	1px solid #dddddd;
+    border-radius: 8px;
+    padding:	16px;
+    max-width:	500px;
+}
+/* formato para los contenedores div de los campos */
+.campo-marca{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+/* formato para los campos de entrada */
+.campo-marca input,
+.campo-marca textarea {
+    padding: 10px;
+    border:	1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.fila-marca{
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
